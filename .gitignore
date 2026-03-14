@@ -1,0 +1,57 @@
+# =========================================================
+# Unity 官方标准 .gitignore 配置
+# =========================================================
+
+# 忽略 Unity 自动生成的庞大缓存和临时文件夹
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# 忽略内存捕获和录屏文件（体积通常极大）
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# 忽略 Visual Studio / VS Code / Rider 自动生成的本地工程文件和缓存
+# 这些文件每次打开代码编辑器都会自动生成，不需要团队共享
+.vs/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# 忽略特定的自动生成 meta 文件（注意：正常的 Assets 下的 meta 文件绝对不能忽略！）
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# 忽略崩溃报告
+sysinfo.txt
+crashlytics-build.properties
+
+# 忽略打包输出的文件
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# 忽略操作系统自动生成的隐藏文件 (Mac/Windows)
+.DS_Store
+Thumbs.db
+Desktop.ini
